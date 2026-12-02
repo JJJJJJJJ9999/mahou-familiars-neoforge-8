@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.mtfamiliars.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ContractImmunityMixin",
+    "TangibleWhitelistMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
